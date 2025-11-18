@@ -1,0 +1,9 @@
+- appearance: none; > om de styling eventjes helemaal uit te schakelen
+- bij elke input MOET een label om te vertellen wat die input is
+- als je type="email" of tel gebruikt dan verandert je toetsenbord om makkelijker te typen en het valideert
+- aan een input kan je een background-image toevoegen om een icoontje toe te voegen
+- ":valid" kan je gebruiken om het veld te stylen als het ingevoerde (bijv. email) valide is 
+- : is voor een state en :: is voor stukje content
+- accent-color om checkbox van kleur te veranderen
+- bij een ::after heb je een content nodig, maar deze kan je gewoon leeg laten (content: "";)
+- 
