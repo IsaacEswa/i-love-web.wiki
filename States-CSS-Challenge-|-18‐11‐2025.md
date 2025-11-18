@@ -6,4 +6,4 @@
 - : is voor een state en :: is voor stukje content
 - accent-color om checkbox van kleur te veranderen
 - bij een ::after heb je een content nodig, maar deze kan je gewoon leeg laten (content: "";)
-- 
+- caret-color is het verticaal lijntje in een input die beweegt als het veld geselecteerd is
