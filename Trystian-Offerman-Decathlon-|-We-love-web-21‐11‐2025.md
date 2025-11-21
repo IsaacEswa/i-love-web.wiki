@@ -74,6 +74,8 @@ Interne npm server waar ze de assets van downloaden/inladen
 ## Welke componenten in een design systeem?:
 ![IMG_0977](https://github.com/user-attachments/assets/826cd935-e0e9-4593-a5e6-92495dc2b5a4)
 
+Zorg ervoor dat de componenten **composable, flexible, accessible, themed, well documenten, consistent, stable en predictable** zijn
+
 
 
 Slogan Decathlon: Experience to move people trough the wonder of sport, enabled by Vitamin play
