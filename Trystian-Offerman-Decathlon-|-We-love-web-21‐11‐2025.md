@@ -53,6 +53,27 @@ In de Foundation staan:
 * Spacing
 
 Deze foundations worden omgezet in Design tokens (variables/global styling). De benamingen worden samen met designers en developers gekozen. 
+![IMG_0975](https://github.com/user-attachments/assets/c3f20995-a0e3-4df8-8221-ee81094a92cb)
+
+### Waarom?
+- Consistent
+- Efficient
+- Schaalbaar
+- Verbeterde samenwerking tussen designers en developers
+- Kwaliteit
+- Toegankelijk
+- Onboarding en training
+
+### Decathlon support: React, Svelte, en Vue
+
+Interne npm server waar ze de assets van downloaden/inladen
+
+## Frontend library:
+![IMG_0976](https://github.com/user-attachments/assets/e1721193-7129-469c-b1dd-0ceb24ea60ec)
+
+## Welke componenten in een design systeem?:
+![IMG_0977](https://github.com/user-attachments/assets/826cd935-e0e9-4593-a5e6-92495dc2b5a4)
+
 
 
 Slogan Decathlon: Experience to move people trough the wonder of sport, enabled by Vitamin play
