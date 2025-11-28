@@ -1,14 +1,30 @@
 1. Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.
 > Ik kan dit bijna helemaal, maar conflicten vermijden heb ik nog niet helemaal onder de knie 🤓
 
+> Issues: https://github.com/IsaacEswa/look-and-feel-corporate-identity/issues?q=is%3Aissue
+
+> Commits: https://github.com/IsaacEswa/look-and-feel-corporate-identity/commits/main/
+
 2. Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
 > Yes dat weet ik 🍗
 
+> https://github.com/IsaacEswa/look-and-feel-corporate-identity/blob/aaff598bd4ebcfdaa4089d1dd1ec8b3ce806c613/index.html#L94-L109
+
+> https://github.com/IsaacEswa/look-and-feel-corporate-identity/blob/main/styles/styles.css
+
 3. Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
 > Yes dat kan ik 🍗
+
+> Interactieve prototype (vorige opleiding): https://www.figma.com/design/Pfb5zl6DT0DpH5eoPiY1Vq/Hartwig-Museum?node-id=0-1&t=6E5c6v1e7TGD6pDZ-1
+
+> Ontwerp dit project (Desktop first ontworpen, maar Mobiel First ontwikkeld): https://www.figma.com/design/RrPBiPFuo9E7nHMh4WATHk/AdConnect?node-id=0-1&t=IemjbPiNxZjt5wa3-1
  
 4. Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
 > Grid en Flex begrijp ik redelijk, maar de overige nog niet helemaal 😅
+
+> Grid: https://github.com/IsaacEswa/look-and-feel-corporate-identity/blob/aaff598bd4ebcfdaa4089d1dd1ec8b3ce806c613/styles/styles.css#L632-L652
+
+> Flex: https://github.com/IsaacEswa/look-and-feel-corporate-identity/blob/aaff598bd4ebcfdaa4089d1dd1ec8b3ce806c613/styles/styles.css#L737-L748
  
 5. Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
 > Yes dat kan ik, maar kan nog iets beter denk ik 🤓
