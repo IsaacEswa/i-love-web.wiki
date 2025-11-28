@@ -47,9 +47,13 @@
 > Kan ik een beetje, maar niet echt vaak gebruikt dus ken nog niet alle mogelijkheden 😅
  
 17. Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken.
+> Geen idee 🫣
  
 18. Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt.
+> Nog niet aan toegekomen 🫣
  
 19. Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website.
+> Heel klein beetje mee wat gedaan, maar nog veel om te leren! 😅
  
 20. Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.
+> Nog niks mee gedaan 🫣
