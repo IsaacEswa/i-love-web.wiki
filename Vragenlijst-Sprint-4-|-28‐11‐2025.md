@@ -28,9 +28,13 @@
  
 5. Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
 > Yes dat kan ik, maar kan nog iets beter denk ik 🤓
+> Kijk hier de testjes: https://github.com/IsaacEswa/all-human-accessible-website/issues
  
 6. Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
 > Dat kan ik, het gaat steeds beter om de juiste HTML tags te gebruiken 🤓
+> Hier zie je een schets van de homepagina https://www.figma.com/design/RrPBiPFuo9E7nHMh4WATHk/AdConnect?node-id=0-1&t=71mRebcCinoTvdpv-1
+
+> Vervolgens voeg ik alle HTML toe van een sectie of de hele pagina en stijl ik het deel voor deel. (https://github.com/IsaacEswa/look-and-feel-corporate-identity/commit/5fd8ba0dc461e34d4fa726b840059aa0c568800c)
  
 7. Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
 > Ik ontwerp Desktop First, maar ik ontwikkel Mobile First. In mijn CSS zie je "@media (min-width)", daar kan je aan herkennen dat ik Mobile First werk. 🍗
