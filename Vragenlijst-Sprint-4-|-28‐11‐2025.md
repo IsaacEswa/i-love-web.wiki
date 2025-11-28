@@ -38,33 +38,51 @@
  
 7. Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
 > Ik ontwerp Desktop First, maar ik ontwikkel Mobile First. In mijn CSS zie je "@media (min-width)", daar kan je aan herkennen dat ik Mobile First werk. 🍗
+
+> Desktop en mobiele designs: https://www.figma.com/design/RrPBiPFuo9E7nHMh4WATHk/AdConnect?node-id=0-1&t=aEoB9wkXBhVz9hjL-1
+
+> Mediaquery: https://github.com/IsaacEswa/look-and-feel-corporate-identity/blob/aaff598bd4ebcfdaa4089d1dd1ec8b3ce806c613/styles/styles.css#L186-L200
  
 8. Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
 > Ik ken de basisregels, soms nog struggle met de units 🤓
+
+> Clamp font-sizes: https://github.com/IsaacEswa/look-and-feel-styleguide/blob/5360bb64b1cd8cba6b50f7bc949f4f242f94a27e/styleguide-ad-connect.css#L66-L89
  
 9. Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.
 > Kan ik! 🍗
+
+> Kleurentest: https://github.com/IsaacEswa/all-human-accessible-website/issues
  
 10. Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
 > Soms nog wel even tips/hulp vragen 🤓
+
+> Sprint 3 README: https://github.com/IsaacEswa/all-human-accessible-website/blob/main/README.md
  
 11. Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders.
 > Bijna! 🤓
  
 12. Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken.
 > Dat kan ik! Soms eerst nog wel ff de wetten doorlezen / meer informatie weten 🤓
+
+> Bekijk deze issue: https://github.com/IsaacEswa/look-and-feel-corporate-identity/issues/8
  
 13. Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label.
 > Dat kan ik! 🍗
+
+> https://github.com/IsaacEswa/look-and-feel-corporate-identity/blob/aaff598bd4ebcfdaa4089d1dd1ec8b3ce806c613/contact.html#L78-L102
  
 14. Ik weet wat Custom Properties in CSS zijn, waarom ze zo heten, hoe je ze gebruikt en dynamisch inzet, en hoe ze samenwerken met specificity, cascade en inheritance.
 > Soms nog wel ff puzzelen 🤓
+
+> https://github.com/IsaacEswa/look-and-feel-styleguide/blob/5360bb64b1cd8cba6b50f7bc949f4f242f94a27e/styleguide-ad-connect.css#L24-L35
  
 15. Ik weet de basis van programmeren, zoals variabelen, functies, loops en data types, en ik weet wat het verschil is tussen een imperatieve taal en een declaratieve taal.
 > JS fundamentals gratis cursus gedaan 😅
  
 16. Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet.
 > Kan ik een beetje, maar niet echt vaak gebruikt dus ken nog niet alle mogelijkheden 😅
+
+> https://github.com/IsaacEswa/look-and-feel-corporate-identity/blob/aaff598bd4ebcfdaa4089d1dd1ec8b3ce806c613/styles/styles.css#L617-L627
  
 17. Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken.
 > Geen idee 🫣
