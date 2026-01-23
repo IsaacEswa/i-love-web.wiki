@@ -15,8 +15,18 @@
 > https://github.com/IsaacEswa/the-startup-responsive-interactive-website/blob/main/styles/styles.css
 
 3. Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
+> Yes dat kan ik 🍗
+
+> Interactieve prototype (vorige opleiding): https://www.figma.com/design/Pfb5zl6DT0DpH5eoPiY1Vq/Hartwig-Museum?node-id=0-1&t=6E5c6v1e7TGD6pDZ-1
+
+> Ontwerp dit project: https://www.figma.com/design/vdGpGHr73XKjW3Zn32Ivgt/RadioGuide?node-id=0-1&t=czAH03vCt5BgvMdO-1
 
 4. Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
+> Grid en Flex begrijp ik goed, bij grid moet ik vaak weer even opfrissen. Fixed en sticky begrijp ik ook beetje, maar de overige nog niet helemaal 🤓
+
+> Grid: https://github.com/IsaacEswa/the-startup-responsive-interactive-website/blob/e4cf35f34e739c178619e5bfa6cc693af4adf098/styles/styles.css#L278-L301
+
+> Flex: https://github.com/IsaacEswa/the-startup-responsive-interactive-website/blob/e4cf35f34e739c178619e5bfa6cc693af4adf098/styles/styles.css#L1-L13
 
 5. Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
 
