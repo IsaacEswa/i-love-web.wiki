@@ -7,6 +7,12 @@
 > Commits: https://github.com/IsaacEswa/the-startup-responsive-interactive-website/commits/main/
 
 2. Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
+> Yes dat weet ik 🍗
+
+> https://github.com/IsaacEswa/the-startup-responsive-interactive-website/blob/e4cf35f34e739c178619e5bfa6cc693af4adf098/index.html#L163-L176
+> https://github.com/IsaacEswa/the-startup-responsive-interactive-website/blob/e4cf35f34e739c178619e5bfa6cc693af4adf098/index.html#L61-L69
+
+> https://github.com/IsaacEswa/the-startup-responsive-interactive-website/blob/main/styles/styles.css
 
 3. Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
 
@@ -40,4 +46,6 @@
 
 18. Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt.
 
-19. Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website. 20. Ik weet wat Ul events en event properties zijn, hoe ik verschillende Ul events in JavaScript kan gebruiken, en wat een callback functie is.
+19. Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website.
+
+20. Ik weet wat Ul events en event properties zijn, hoe ik verschillende Ul events in JavaScript kan gebruiken, en wat een callback functie is.
