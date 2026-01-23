@@ -73,7 +73,7 @@
 > Dat kan ik! 🍗
 
 18. Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt.
-> Heb ik in sprint 6 helaas niet gedaan, wel een User story en scenario maar niet uitgevoerd.
+> Heb ik in sprint 6 helaas niet gedaan, wel een User story en scenario maar niet uitgevoerd. 🤓
 
 > In Sprint 5 wel gedaan: https://github.com/IsaacEswa/fix-the-flow-interactive-website/issues/8
 
