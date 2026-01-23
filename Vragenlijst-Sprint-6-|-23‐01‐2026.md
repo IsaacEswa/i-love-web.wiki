@@ -29,16 +29,23 @@
 > Flex: https://github.com/IsaacEswa/the-startup-responsive-interactive-website/blob/e4cf35f34e739c178619e5bfa6cc693af4adf098/styles/styles.css#L1-L13
 
 5. Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
+> Yes dat kan ik, maar kan nog iets beter en uitgebreider denk ik 🤓
+> Kijk hier de testjes: https://github.com/IsaacEswa/the-startup-responsive-interactive-website/issues/
 
 6. Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
+> Dat kan ik, het gaat steeds beter om de juiste HTML elementen en landmarks te gebruiken 🤓
 
 7. Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
+> Yes dat weet ik 🍗
 
 8. Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
+> Ik ken de basisregels, soms nog struggle met de juiste units 🤓
 
 9. Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.
+> Kan ik! 🍗
 
 10. Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
+> Soms nog wel even tips/hulp vragen 🤓
 
 11. Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders.
 
