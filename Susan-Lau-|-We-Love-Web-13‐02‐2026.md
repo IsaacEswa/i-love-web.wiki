@@ -13,3 +13,7 @@ Where do I get data from?
 
 How do I get that data in the backend?
 How is the data handed over
+
+## Belangrijk om te weten
+- loops
+- if (en else) statements
