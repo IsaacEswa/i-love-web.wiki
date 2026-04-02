@@ -35,28 +35,30 @@
 > 3pt | Ik heb views aangemaakt. met Liquid gewerkt en vond dit wel eenvoudig om te doen. Voorbeeld
 
 13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
-> 
+> 3pt | Ik heb er mee gewerkt en vond dit wel eenvoudig om te doen, wil nog meer uithalen in partials. [Header partial](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/main/views/partials/head.liquid)
 
 14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
-> 
+> 2pt | Ik heb ermee gewerkt alleen weet ik nog niet helemaal uit mijn hoofd hoe ik de meeste filters kan toepassen. [Bron](https://directus.io/docs/guides/connect/filter-rules)
 
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
-> 
+> 1pt | Dit weet ik nog niet helemaal goed.
 
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
-> 
+> 1pt | Ik weet klein beetje wat `if` en `else` zijn, heb het nu met hulp toegepast. Kijk [hier](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/views/details.liquid#L84-L95)
+
+> [For loops](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/views/district.liquid#L60-L75)
 
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
-> 
+2pt | ik weet het nog niet precies, maar erken het wel snel
 
 18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
-> 
+> 1pt | ik heb wel uitleg gekregen maar ik kan niet precies in eigen woorden. `await` = wacht tot iets klaar is
 
 19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
-> 
+> 2pt | volgens mij is client-side meer aan de voorkant (dus interacties) en server-side is bijv dynamische content of API's
 
 20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
->
+> 2pt | ik heb dit gemaakt in mijn website, maar ik heb dit samen met docenten gedaan, niet helemaal zelf. [POST](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/server.js#L281-L299)
 
 21. Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
 > 
