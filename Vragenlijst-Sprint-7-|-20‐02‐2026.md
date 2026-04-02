@@ -38,7 +38,7 @@
 > 3pt | Ik weet hoe ik dit moet doen. [Map](https://github.com/WebTins/connect-your-tribe-team-squad-page/tree/cb01644e42f8e7906a894383e38762c60ecdaa5c/views)
 
 14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
-> 2pt | Ik heb ermee gewerkt alleen weet ik nog niet helemaal uit mijn hooft hoe ik de meeste filters kan toepassen. [Bron](https://directus.io/docs/guides/connect/filter-rules)
+> 2pt | Ik heb ermee gewerkt alleen weet ik nog niet helemaal uit mijn hoofd hoe ik de meeste filters kan toepassen. [Bron](https://directus.io/docs/guides/connect/filter-rules)
 
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
 > 0pt | nog niet
