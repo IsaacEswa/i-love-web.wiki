@@ -32,7 +32,7 @@
 > 2pt | Ik heb het gedaan en het is tot nu toe wel gelukt. Maar moet nog wel vragen aan docenten of kijken in voorbeelden hoe het precies gaat. [Voorbeeld](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/server.js#L115-L165)
 
 12. Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen
-> 3pt | Ik heb er mee gewerkt en vond dit wel eenvoudig om te doen. Voorbeeld
+> 3pt | Ik heb views aangemaakt. met Liquid gewerkt en vond dit wel eenvoudig om te doen. Voorbeeld
 
 13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
 > 
