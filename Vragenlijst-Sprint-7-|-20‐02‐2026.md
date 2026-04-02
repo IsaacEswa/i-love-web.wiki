@@ -2,7 +2,7 @@
 > 2pt | Ik weet wat het is, maar kan het nog niet helemaal
 
 2. Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code
-> 3pt | ik kan package installeren met `npm install`, maar weet niet precies wat de packages doen
+> 2pt | ik kan package installeren met `npm install`, maar weet niet precies wat de packages doen
 
 3. Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is
 > 3pt | Met `npm start` start je het project en staat de localhost aan. Met `CMD + C` stop je het project. Het herstarten is nodig wanneer je aanpassingen hebt gemaakt in de server.js
