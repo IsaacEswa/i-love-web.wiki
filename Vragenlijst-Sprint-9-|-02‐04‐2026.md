@@ -61,16 +61,16 @@
 > 2pt | ik heb dit gemaakt in mijn website, maar ik heb dit samen met docenten gedaan, niet helemaal zelf. [POST](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/server.js#L281-L299)
 
 21. Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
-> 
+> 1pt | Ik heb wel een POST formulier die data bewaart in de REST APT maar ik heb het filteren van comments nog niet gedaan.
 
 22. Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
-> 
+> 3pt | heb ik gedaan. Ik had eerst mock data en daarna vervangen met Liquid. [Kijk hier](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/views/index.liquid#L37-L56)
 
 23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
-> 
+> 1pt | Ik heb de [empty state](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/views/details.liquid#L91-L95) met `else` gedaan. Loading, success states moet ik nog toepassen maar weet nog niet hoe.
 
 24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
->
+> 0pt | nog niet gedaan
 
 25. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
-> 
+> 1pt | Ik weet wat PE en feature detection is, maar ken nog niet minimaal 5 strategieën en heb het nog niet toegepast in mijn website. Ik wil `@media (prefers-reduced-motion)`, `@supports` en `@media (prefers-color-scheme)` toepassen
