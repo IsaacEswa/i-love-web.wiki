@@ -2,28 +2,28 @@
 > 2pt | Ik weet wat het is, maar kan het nog niet helemaal
 
 2. Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code
-> 3pt | ik kan package installeren met npm install, maar weet niet precies wat de packages doen
+> 3pt | ik kan package installeren met `npm install`, maar weet niet precies wat de packages doen
 
 3. Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is
 > 3pt | Met `npm start` start je het project en staat de localhost aan. Met `CMD + C` stop je het project. Het herstarten is nodig wanneer je aanpassingen hebt gemaakt in de server.js
 
 4. Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server
-> 1pt, Ik weet hoe je kan console loggen alleen weet ik soms niet wat je precies moet loggen.
+> 1pt | Ik weet hoe je kan console loggen alleen weet ik soms niet wat je precies moet loggen om te debuggen.
 
 5. Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken
-> 2pt, ik weet wat URLs zijn en dat je een logische URL moet hebben, maar kan nog niet elk onderdeel benoemen
+> 2pt | ik weet wat URLs zijn en dat je een logische URL moet hebben, maar kan nog niet elk onderdeel benoemen
 
 6. Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp
 > 2pt | Ik kan het nog niet helemaal maar ik kan wel gedeeltelijk een route aanmaken. [Voorbeeld](https://github.com/IsaacEswa/connect-your-tribe-squad-page/blob/923e7459b438e9c267f6b9b78ca6c82e6d5ac4ee/server.js#L86-L107)
 
 7. Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken
-> 1pt | Ik heb er mee gewerkt maar weet nog niet de volledige functie daarvan.
+> 1pt | Ik heb er mee gewerkt maar weet nog niet de volledige functie ervan.
 
 8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen
 > 2pt | Ik heb er mee gewerkt alleen vindt ik het nog lastig te berijpen
 
 9. Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is
-> 3pt | Ik weet dat HTTP (Hyper Text Transfer Protocol) is en dat met GET je de data ophaalt en met POST je data gaat posten.
+> 3pt | Ik weet wat HTTP is en dat met GET je de data ophaalt en met POST je data gaat posten, van en naar database.
 
 10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints
 > 2pt | Ik weet dat je data kan ophalen via een API, wat valide JSON is, alleen nog beetje struggles met endpoints
