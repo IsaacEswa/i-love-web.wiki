@@ -49,7 +49,7 @@
 > [For loops](https://github.com/IsaacEswa/the-web-is-for-everyone-interactive-functionality/blob/d6ec9fbf8c5d53661b7a04b5b4a029f542695960/views/district.liquid#L60-L75)
 
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
-2pt | ik weet het nog niet precies, maar erken het wel snel
+> 2pt | ik weet het nog niet precies, maar erken het wel snel
 
 18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
 > 1pt | ik heb wel uitleg gekregen maar ik kan niet precies in eigen woorden. `await` = wacht tot iets klaar is
