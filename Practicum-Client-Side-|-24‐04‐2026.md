@@ -8,3 +8,7 @@ Pseudo code in ontwerp voorbeeld:
 2. Data fetchen
 3. Data verwerken
 4. Loading state verwijderen
+
+# JavaScript
+- teveel comments in code is moeilijk te lezen, dus je kan een kopie maken zonder comments.
+- `type="module"` betekent: het maakt het mogelijk om als een module in te laten, lijkt op `import express from 'express'`. Dit maakt het mogelijk om je script te hergebruiken zonder dat je de hele code hoeft te gebruiken. (Joostf / GSAP-timelines als voorbeeld)
