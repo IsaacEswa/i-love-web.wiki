@@ -24,15 +24,24 @@ Pseudo code in ontwerp voorbeeld:
 
 * `async function(event)` | `async` betekent dat iets asynchroon wordt verstuurd naar de server. `event` is een parameter, het is alle info over wat er net gebeurd is en waarom jouw functie wordt uitgevoerd.
 
-## function VB
+## function VB (functie niet een object teruggeeft)
 function Bottle () {
-this.brand = 'dopper'
-this.drink = function (liquid) {
-return liquid
-}
+  this.brand = 'dopper'
+  this.drink = function (liquid) {
+    return liquid
+  }
 }
 
 const myDopper = new Bottle()
+
+function Bottle (brand) {
+  this.brand = brand
+  this.drink = function (liquid) {
+    return liquid
+  }
+}
+
+const myDopper = new Bottle('dopper')
 
 
 
