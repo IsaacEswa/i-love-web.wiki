@@ -9,7 +9,7 @@ Pseudo code in ontwerp voorbeeld:
 1. Loading state tonen
 2. Haal data uit de form
 3. Data fetchen
-4. Data verwerken
+4. Data verwerken (maak data geschikt voor de server)
 5. Loading state verwijderen
 
 # JavaScript
@@ -23,6 +23,8 @@ Pseudo code in ontwerp voorbeeld:
 
 
 * `async function(event)` | `async` betekent dat iets asynchroon wordt verstuurd naar de server. `event` is een parameter, het is alle info over wat er net gebeurd is en waarom jouw functie wordt uitgevoerd.
+
+* `new function ()` geeft altijd een object terug
 
 ## function VB (functie niet een object teruggeeft)
 function Bottle () {
@@ -43,5 +45,8 @@ function Bottle (brand) {
 
 const myDopper = new Bottle('dopper')
 
+# Bronnen
+- [FormData object](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest_API/Using_FormData_Objects)
+- [URLSearchParams](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams)
 
 
