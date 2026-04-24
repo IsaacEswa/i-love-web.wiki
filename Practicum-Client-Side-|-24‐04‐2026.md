@@ -3,6 +3,7 @@
 - Van ontwerp naar pseudo naar code
 - Niet een volledige page reload, maar alleen wat gereload moet worden
 - `document.querySelector` werkt, maar probeer het zo specifiek mogelijk te doen. Dus bijvoorbeeld: `articleForm.querySelector`.
+- `form` is nodig om data te verzenden naar de server
 
 Pseudo code in ontwerp voorbeeld:
 1. Loading state tonen
@@ -22,6 +23,16 @@ Pseudo code in ontwerp voorbeeld:
 
 
 * `async function(event)` | `async` betekent dat iets asynchroon wordt verstuurd naar de server. `event` is een parameter, het is alle info over wat er net gebeurd is en waarom jouw functie wordt uitgevoerd.
+
+## function VB
+function Bottle () {
+this.brand = 'dopper'
+this.drink = function (liquid) {
+return liquid
+}
+}
+
+const myDopper = new Bottle()
 
 
 
