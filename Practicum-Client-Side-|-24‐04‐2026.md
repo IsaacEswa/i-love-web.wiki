@@ -46,7 +46,8 @@ function Bottle (brand) {
 const myDopper = new Bottle('dopper')
 
 # Bronnen
-- [FormData object](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest_API/Using_FormData_Objects)
+- [FormData object](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest_API/Using_FormData_Objects) | [Entries](https://developer.mozilla.org/en-US/docs/Web/API/FormData/entries)
 - [URLSearchParams](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams)
+- [DOMParser](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser) | [parseFromString](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser/parseFromString)
 
 
