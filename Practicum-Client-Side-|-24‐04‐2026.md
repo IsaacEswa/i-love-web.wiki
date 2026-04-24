@@ -2,12 +2,14 @@
 - Ga niet consumeren, maar ga vragen stellen. Daarvan ga je juist leren.
 - Van ontwerp naar pseudo naar code
 - Niet een volledige page reload, maar alleen wat gereload moet worden
+- `document.querySelector` werkt, maar probeer het zo specifiek mogelijk te doen. Dus bijvoorbeeld: `articleForm.querySelector`.
 
 Pseudo code in ontwerp voorbeeld:
 1. Loading state tonen
-2. Data fetchen
-3. Data verwerken
-4. Loading state verwijderen
+2. Haal data uit de form
+3. Data fetchen
+4. Data verwerken
+5. Loading state verwijderen
 
 # JavaScript
 * teveel comments in code is moeilijk te lezen, dus je kan een kopie maken zonder comments.
