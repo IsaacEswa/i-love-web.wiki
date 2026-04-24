@@ -16,4 +16,12 @@ Pseudo code in ontwerp voorbeeld:
 * `type="module"` betekent: het maakt het mogelijk om als een module in te laten, lijkt op `import express from 'express'`. Dit maakt het mogelijk om je script te hergebruiken zonder dat je de hele code hoeft te gebruiken. ([Joostf / GSAP-timelines](https://github.com/joostf/GSAP-timelines/tree/main/static/js) als voorbeeld). Browsers die `type="module"` supporten voeren het uit, browsers die het niet supporten voeren dan de code van de server.js uit. Dus het blijft werkend, zonder de enchancements en leuke animaties etc.
 * `action` is de url waar je het naar verstuurd en `method="POST"` is de methode die je meegeeft, dit is **essentieel**. 
 * Manier van JS schrijven van Joost:
-> eerst `// variabelen` vervolgens `// code logic` daarna `// function declarations`
+1. eerst `// variabelen`
+2. vervolgens `// code logic`
+3. daarna `// function declarations`
+
+
+* `async function(event)` | `async` betekent dat iets asynchroon wordt verstuurd naar de server. `event` is een parameter, het is alle info over wat er net gebeurd is en waarom jouw functie wordt uitgevoerd.
+
+
+
