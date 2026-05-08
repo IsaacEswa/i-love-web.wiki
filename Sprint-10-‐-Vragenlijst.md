@@ -1,5 +1,3 @@
-🫣 = 0 punten 😅 = 1 punt 🤓 = 2 punten 🍦 = 3 punten
-
 1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten. 
 > 2pt Antwoord: client side is voor animatie en interactie (voorkant) en server side is voor je data (achterkant)
 
@@ -33,7 +31,7 @@
 > 2pt, Ik heb afbeeldingen ingeladen met `<picture>` en queryparameters zoals `format=`, `quality=`, `width=`
 
 11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen.
-2pt, De performance audit begrijp ik en ik begrijp hoe ik problemen kan oplossen. Ik had laatst een oranje score maar geen diagnostische gegevens, dat is wel verwarrend
+> 2pt, De performance audit begrijp ik en ik begrijp hoe ik problemen kan oplossen. Ik had laatst een oranje score maar geen diagnostische gegevens, dat is wel verwarrend
 
 12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement.
 > 2pt, Ik heb dit gedaan en het werkt. Maar nog uit mijn hoofd doen nog niet.
@@ -42,7 +40,7 @@
 > 2pt, Ja ik gebruik Can I Use, maar wil me hier nog in verdiepen
 
 14. Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten.
-> 2pnt, Ik heb ermee gewerkt maar nog niet helemaal zelfstandig.
+> 2pt, Ik heb ermee gewerkt maar nog niet helemaal zelfstandig.
 
 15. Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
 > 0pt, scope weet ik beetje en event loop heb ik wel eens van gehoord en gezien
@@ -72,5 +70,7 @@
 > 1pt, met animaties kan dat en bijv. met view-transitions.
 
 24. Ik kan scroll-driven animations inzetten om de UI beter te maken.
+> 1pt, ik heb dat toegevoegd in een vorige project. Ik wil dat nu ook toepassen dat er elementen in worden gefade
 
-Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS.🍦
+Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+> 0pt
