@@ -74,3 +74,5 @@
 
 Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
 > 0pt
+
+**Totaal: 33 punten**
