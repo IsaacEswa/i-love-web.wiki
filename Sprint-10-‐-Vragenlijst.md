@@ -24,7 +24,7 @@
 > 0pt
 
 8. Ik kan met een client-side fetch een werkend formulier verrijken
-> 3pt, Ik heb een werkend formulier kunnen maken met client-side fetch voor mijn empty, loading & success state.
+> 2pt, Ik heb een werkend formulier kunnen maken met client-side fetch voor mijn empty, loading & success state.
 
 9. Ik kan multi-page en single-page view transitions inzetten en aanpassen.
 > 1pt, ik heb het toegevoegd op mijn website mbv CSS challenge. Ik begrijp niet helemaal hoe het werkt nog
@@ -32,32 +32,45 @@
 10. Ik kan verschillende manieren van responsive images uitleggen en toepassen.
 > 2pt, Ik heb afbeeldingen ingeladen met `<picture>` en queryparameters zoals `format=`, `quality=`, `width=`
 
-Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen. 🤓
+11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen.
+2pt, De performance audit begrijp ik en ik begrijp hoe ik problemen kan oplossen. Ik had laatst een oranje score maar geen diagnostische gegevens, dat is wel verwarrend
 
-Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement. 🤓
+12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement.
+> 2pt, Ik heb dit gedaan en het werkt. Maar nog uit mijn hoofd doen nog niet.
 
-Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers.🤓
+13. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers.
+> 2pt, Ja ik gebruik Can I Use, maar wil me hier nog in verdiepen
 
-Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten. 😅
+14. Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten.
+> 2pnt, Ik heb ermee gewerkt maar nog niet helemaal zelfstandig.
 
-Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 🫣
+15. Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
+> 0pt, scope weet ik beetje en event loop heb ik wel eens van gehoord en gezien
 
-Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 🫣
+16. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+> 0pt
 
-Ik weet hoe ik formulieren pro-actief kan valideren met client-side code.😅 dat kan ik niet doen
+17. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code.
+> 0pt
 
-Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf. 🤓 Gebruik geen ARIA als gewone HTML hetzelfde al goed kan oplossen
+18. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf.
+> 3pt "Gebruik geen ARIA als gewone HTML hetzelfde al goed kan oplossen"
 
-Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen.🤓
+19. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen.
+> 1pt ik weet wat layout shifts zijn, maar oorzaken en oplossingen weet ik nog niet helemaal
 
-Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren.🤓
+20. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren.
+> 2pt, Ik heb ermee gewerkt en naar gekeken tijdens de Performance test. 
 
-Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en codevaardigheden om die toe te passen.🫣
+21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en codevaardigheden om die toe te passen.
+> 1pt, ik weet wat voor invloed het heeft maar ik kan get nog niet toepassen. Ben ik wel van plan
 
-Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren.😅
+22. Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren.
+> 1pt, Nog niet helemaal
 
-Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen. 🤓
+23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen.
+> 1pt, met animaties kan dat en bijv. met view-transitions.
 
-Ik kan scroll-driven animations inzetten om de UI beter te maken.😅
+24. Ik kan scroll-driven animations inzetten om de UI beter te maken.
 
 Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS.🍦
