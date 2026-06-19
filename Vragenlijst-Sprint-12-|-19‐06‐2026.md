@@ -1,32 +1,32 @@
 1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten. 
-> 
+> 3pt client side is voor enhancements, animatie en interactie (frontend) en server side is voor je data (backend)
 
 2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen.
-> 
+> 2pt Ik gebruik `console.log` om JS te debuggen. Voor Liquid kijk ik in de DevTools hoe het gerenderd wordt, ik heb ook gebruik gemaakt van {{ ... | json }} om te kijken welke JSON geladen wordt.
 
 3. Ik kan GET en POST routes aanmaken en request parameters gebruiken.
-> 
+> 3pt ik kan het wel en begrijp beter wat er in de routes staan, maar ik doe het nog wel van een voorbeeld en nog niet uit mijn hoofd
 
 4. Ik kan server-side JSON data fetchen uit een REST API.
-> 
+> 2pt ik beheers het nog niet helemaal maar ik heb er wel mee gewerkt en begrijp het steeds meer en meer. Ik weet nog niet precies wat handig is qua query parameters om mee te geven aan de fetch.
 
 5. Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters.
-> 
+> 3pt dat kan ik 
 
 6. Ik snap wat de async en await keywords doen in JavaScript code.
-> 
+> 1pt `async` en `await` worden gebruikt om met asynchrone code te werken op een manier die lijkt op gewone, synchroon leesbare code. `async` zet een functie om in een functie die altijd een `Promise` teruggeeft. await pauzeert tijdelijk de uitvoering van die functie totdat een `Promise` is voltooid.
 
 7. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON.
-> 
+> 0pt
 
 8. Ik kan met een client-side fetch een werkend formulier verrijken
-> 
+> 3pt dat kan ik, nog niet helemaal uit mijn hoofd maar wel met een voorbeeld. Ik begrijp ook grotendeels wat er staat
 
 9. Ik kan multi-page en single-page view transitions inzetten en aanpassen.
-> 
+> 3pt dat kan ik
 
 10. Ik kan verschillende manieren van responsive images uitleggen en toepassen.
-> 
+> 2pt, Ik heb afbeeldingen ingeladen met `<picture>` en queryparameters zoals o.a. `quality=`. Ik weet dat je meer kan met dit element, zoals bijv. `orientation: portrait`. Maar dat heb ik nog niet gebruikt, maar wil ik wel gaan doen
 
 11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen.
 > 
