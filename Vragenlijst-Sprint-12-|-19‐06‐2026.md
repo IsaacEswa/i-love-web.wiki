@@ -29,34 +29,34 @@
 > 2pt, Ik heb afbeeldingen ingeladen met `<picture>` en queryparameters zoals o.a. `quality=`. Ik weet dat je meer kan met dit element, zoals bijv. `orientation: portrait`. Maar dat heb ik nog niet gebruikt, maar wil ik wel gaan doen
 
 11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen.
-> 
+> 2pt, De performance audit begrijp ik en ik begrijp hoe ik problemen kan oplossen. Ik had laatst een oranje score maar geen diagnostische gegevens, dat is wel verwarrend
 
 12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement.
-> 
+> 3pt, dit weet ik, maar nog uit mijn hoofd doen nog niet. Ik ontwikkel eerst met PE en daarna pas verbeteren met client-side JS
 
 13. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers.
-> 
+> 3pt, Ja ik gebruik Can I Use, maar wil me hier nog in verdiepen. Op LinkedIn zie ik ook posts voorbijkomen met nieuwe technieken, die wil ik nog gaan gebruiken/proberen.
 
 14. Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten.
-> 
+> 3pt, weet ik
 
 15. Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
-> 
+> 1pt, alleen scope weet ik
 
 16. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
-> 
+> 3pt kan ik
 
 17. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code.
-> 
+> 3pt kan ik, bijv met `required`
 
 18. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf.
-> 
+> 3pt "Gebruik geen ARIA als gewone HTML hetzelfde al goed kan oplossen"
 
 19. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen.
-> 
+> 2pt ik weet wat layout shifts zijn, kunnen veroorzaakt worden door bijv. afbeeldingen zonder vaste afmetingen en webfonts. Ik weet hoe ik het kan meten en oplossen
 
 20. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren.
-> 
+> Het zijn de 3 belangrijke performance indicatoren van google die de UX van een website meten. Ik weet hoe ik de cijfers (en kleuren) moet interpreteren
 
 21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en codevaardigheden om die toe te passen.
 > 
@@ -70,7 +70,7 @@
 24. Ik kan scroll-driven animations inzetten om de UI beter te maken.
 > 
 
-Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
 > 
 
 **Totaal: punten**
