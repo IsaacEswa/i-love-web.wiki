@@ -59,18 +59,18 @@
 > Het zijn de 3 belangrijke performance indicatoren van google die de UX van een website meten. Ik weet hoe ik de cijfers (en kleuren) moet interpreteren
 
 21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en codevaardigheden om die toe te passen.
-> 
+> 1pt, ik weet wat voor invloed het heeft maar ik kan het nog niet toepassen. Ik ben van plan om skeleton toe te voegen in mijn volgende projecten
 
 22. Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren.
-> 
+> 3pt
 
 23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen.
-> 
+> 3pt
 
 24. Ik kan scroll-driven animations inzetten om de UI beter te maken.
-> 
+> 2pt
 
 25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
-> 
+> 2pt
 
 **Totaal: punten**
