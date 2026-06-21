@@ -74,3 +74,7 @@
 > 2pt
 
 **Totaal: 59 punten**
+
+# Conclusie
+Tijdens de afgelopen 3 sprints ben ik vooral gegroeid in het gebruiken van client-side JS om de UX en UI te verbeteren. Ik heb geleerd hoe ik een website interactiever kan maken met onder andere view transitions, UI states, formulieren met client-side fetch en scroll-driven animations, terwijl de basisfunctionaliteit dankzij Progressive Enhancement altijd blijft werken.
+Deze technieken heb ik toegepast in mijn projecten om de gebruikerservaring prettiger en vloeiender te maken. Daarnaast ben ik beter gaan letten op performance en toegankelijkheid, zodat mijn websites niet alleen leuker zijn om te gebruiken, maar ook snel en voor iedereen goed werken. Ik merk dat ik steeds beter begrijp waarom ik bepaalde technieken inzet en kan deze steeds zelfstandiger toepassen.
