@@ -21,7 +21,10 @@
 6. Ik kan data opslaan in een database (zoals Directus) via het SvelteKit framework.
 > 1pt, neem aan dat dit met POST moet in je `+server.js`. [SvelteKit docs POST handlers](https://svelte.dev/tutorial/kit/post-handlers).Ik heb dit nog niet gedaan met SvelteKit
 7. Ik begrijp hoe file-based routing werkt binnen SvelteKit.
+> 2pt, ik heb dat met mijn team gedaan voor de squadpage. Zelf heb ik niet de dynamische route aangemaakt, dus daar wil ik me nog in verdiepen. [Bekijk hier
+](https://github.com/WebTins/your-tribe-for-life-squad-page/tree/main/src/routes). 
 8. Ik kan url driven development toepassen op mijn project
+> 2pt, ik kan UDD nog niet helemaal zelf toepassen, maar ik weet wat het is. Zoals ik bij 7. benoemde, wil ik me nog verdiepen in dynamische slugs. Ik kan `URLSearchParams` & `params.set` ook nog niet helemaal zelfstandig. 
 9. Ik kan unieke layouts bouwen, die DRY zijn.
 10. Ik kan herbruikbare componenten bouwen en die met props configureren.
 11. Ik kan nadenken over de opbouw van een component library / design system (herbruikbaarheid, consistentie).
