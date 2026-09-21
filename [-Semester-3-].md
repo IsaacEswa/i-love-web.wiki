@@ -11,7 +11,7 @@
 1. Ik begrijp JavaScript-fundamenten (variabelen, functies, arrays, objecten, loops).
 > 2pt. Ik begrijp wat het is, maar kan niet alles zelfstandig gebruiken
 2. Ik begrijp gevorderde JavaScript-concepten (destructuring, promises, callbacks, closures).
-> 1pt, ik heb het wel eerder gebruikt met AI maar weet niet precies hoe het werkt. [Destructuring](https://github.com/IsaacEswa/proof-of-concept/blob/04ae8bc1d9ab32f485f46f39903c0f62e10468cc/server.js#L29) heb ik al eerder gebruikt
+> 1pt, ik heb het wel eerder gebruikt met AI maar weet niet precies hoe het werkt. [Destructuring 01](https://github.com/IsaacEswa/proof-of-concept/blob/04ae8bc1d9ab32f485f46f39903c0f62e10468cc/server.js#L29) & [Destructuring  02](https://github.com/IsaacEswa/your-tribe-for-life-profile-card/blob/eaed477e5c1976fb41cbd0e96ebcb2c59bc443b4/src/routes/%2Bpage.svelte#L6) heb ik al eerder gebruikt
 3. Ik weet wat TypeScript toevoegt aan JavaScript en kan basale type-annotaties lezen.
 > 2pt, volgens mij kan je met TS handmatig aangeven wat voor JS datatype het is (string, boolean etc). Basale type-annotaties lezen kan ik wel denk ik
 4. Ik kan mijn eigen code debuggen in de context van SvelteKit.
@@ -26,27 +26,52 @@
 8. Ik kan url driven development toepassen op mijn project
 > 2pt, ik kan UDD nog niet helemaal zelf toepassen, maar ik weet wat het is. Zoals ik bij 7. benoemde, wil ik me nog verdiepen in dynamische slugs. Ik kan `URLSearchParams` & `params.set` ook nog niet helemaal zelfstandig. 
 9. Ik kan unieke layouts bouwen, die DRY zijn.
+> 2pt, ik kan dat denk ik wel maar nog niet optimaal.
 10. Ik kan herbruikbare componenten bouwen en die met props configureren.
+> 2pt, ik heb nog niet helemaal zelf een component gebouwd, maar weet wel beetje hoe dit moet en heb ook al met `$props()` gewerkt. [Bekijk hier.](https://github.com/IsaacEswa/your-tribe-for-life-profile-card/blob/eaed477e5c1976fb41cbd0e96ebcb2c59bc443b4/src/routes/%2Bpage.svelte#L6)
 11. Ik kan nadenken over de opbouw van een component library / design system (herbruikbaarheid, consistentie).
+> 2pt, dat kan ik. maar vaak kan ik dat beter bepalen tijdens het bouwen ipv van te voren. Zie [deze issue](https://github.com/WebTins/your-tribe-for-life-squad-page/issues/12) & deze [Pull Request](https://github.com/WebTins/your-tribe-for-life-squad-page/pull/29).
 12. Ik kan beargumenteren waarom een bepaalde techstack (bijv. SvelteKit vs. React) past bij een project (UX/DX/CX-afwegingen).
+> 1pt, SvelteKit is een framework routing en SSR al ingebouwd heeft. React is vooral een UI-library en geeft je meer vrijheid om zelf je tools en structuur te kiezen. Daardoor is SvelteKit vaak eenvoudiger voor kleinere projecten en React kan handig zijn voor grotere en complexere projecten. Ik ken andere frameworks / techstacks nog niet goed genoeg en wil me daarin verdiepen.
 13. Ik kan een informatie architectuur opzetten en overbrengen aan anderen.
+> 0pt, ik weet niet wat dat is
 14. Ik gebruik wat build tools en linters zijn en ik kan ze gericht inzetten
+> 0pt, ik weet niet wat dat is
 15. Ik kan responsive afbeeldingen toepassen (bijv. srcset/sizes of art direction).
+> 2pt, ik weet wat het is en heb ermee geëxperimenteerd. Maar ben dat beetje vergeten maar ik weet dat het heel handig kan zijn en wil het vaker gebruiken.
 16. Ik kan "the new responsive" toepassen: componentgebaseerd responsive ontwerpen met container queries in plaats van alleen media queries.
+> 0pt, nog niet
 17. Ik kan typografie doordacht toepassen in een webdesign (schaal, leesbaarheid, hiërarchie).
+> 3pt
 18. Ik kan compositieprincipes (hiërarchie, ruimte, kleur) toepassen in mijn ontwerp.
+> 3pt
 19. Ik kan progressive enhancement toepassen (RAPPE: Responsive, Accessible, Performant, Progressively Enhanced).
+> 3pt
 20. Ik kan animaties toevoegen met CSS en/of een animatiebibliotheek, zoals GSAP, om een interface pleasurable te maken.
+> 2pt, ik heb wat animaties met CSS toegevoegd en een [squadpage met GSAP](https://github.com/IsaacEswa/connect-your-tribe-team-squad-page/blob/main/public/scripts/script.js) gemaakt maar ik wil me hier verder in verdiepen
 21. Ik kan formulieren bouwen met goede validatie, client-side en server-side.
+> 2pt, kan dit nog niet helemaal zelfstandig
 22. Ik weet wanneer wel én wanneer niet ARIA toe te passen.
+> 1pt nog niet echt
 23. Ik ken de Core Web Vitals en kan ze meten (bijv. met Lighthouse).
+> 2pt
 24. Ik begrijp het verschil tussen server side rendering en client side rendering.
+> 3pt
 25. Ik ontwerp bewust met UI states (loading, error, empty, success) in gedachten.
+> 2pt, soms vergeet ik de UI states als ik aan het designen ben
 26. Ik voeg bewust "UI delight" toe (kleine consistente details die de gebruikerservaring leuker maken).
+> 2pt, interacties zoals active & hover. Maar ik wil nog animaties zoals scroll-driven animaties toevoegen. En leukere hover effecten (bijv over een achtergrond of afbeelding) 
 27. Ik kan mijn code laten voldoen aan vastgestelde code conventies en git flow, zoals die van FDND Agency.
+> 2pt, soms vergeet ik de code conventies (zoals commit messages)
 28. Ik kan git op de terminal gebruiken.
+> 0pt, gebruik altijd GitHub desktop 
 29. Ik kan issues en pull requests gebruiken volgens een vastgestelde workflow (feature branches, reviews).
+> 2pt, soms vergeet ik een branche aan te maken vanuit de issue
 30. Ik kan meewerken in een Scrum/Agile werkwijze (planning poker, MoSCoW, refinement, sprintplanning, retrospectives).
+> 2pt, moet de werkwijze nog iets meer onder de knie krijgen.
 31. Ik kan de voortgang van een project inzichtelijk maken (bijv. met een burndown/burnup chart en projectboard).
+> 2pt, projectboard gebruik ik al maar wil dat nog beter gebruiken. Burndown/burnup chart ken ik niet
 32. Ik kan een project professioneel opleveren, inclusief documentatie voor overdracht (quality assurance/handover).
+> 1pt, documentatie kan nog professioneler
 33. Ik kan een project live zetten via een hostingdienst (zoals Netlify) en begrijp de basis van DNS.
+> 2pt, live zetten kan ik en ik weet een beetje wat DNS is
