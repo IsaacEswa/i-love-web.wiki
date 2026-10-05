@@ -77,3 +77,10 @@
 > 2pt, live zetten kan ik en ik weet een beetje wat DNS is
 
 **Totaal: 57pt**
+
+# Typografie
+## Variable fonts
+- [Free Fonts Fontesk](https://fontesk.com)
+- [Variablefonts animaties](https://variablefonts.io)
+- [CSS fontstack (fallbacks)](https://www.cssfontstack.com)
+- MDN [fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts), [fragmentation](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fragmentation), [text](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Text)
