@@ -85,3 +85,4 @@
 - [CSS fontstack (fallbacks)](https://www.cssfontstack.com)
 - MDN [fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts), [fragmentation](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fragmentation), [text](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Text)
 - [More Meaningful Typography](https://alistapart.com/article/more-meaningful-typography/)
+- [Interactivity and Animation with Variable Fonts](https://24ways.org/2019/interactivity-and-animation-with-variable-fonts/)
