@@ -159,5 +159,5 @@
 33. Ik kan een project live zetten via een hostingdienst (zoals Netlify) en begrijp de basis van DNS.
 > 2pt, live zetten kan ik en ik weet een beetje wat DNS is
 
-**Totaal: pt**
+**Totaal: 66pt**
 
