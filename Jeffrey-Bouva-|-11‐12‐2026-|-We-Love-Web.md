@@ -46,6 +46,10 @@ Data-migratie nodig als je een nieuwe website hebt gemaakt, voor SEO
 
 - Ze gebruiken de checklist van OWASP om security te checken
 
+- Communicatie met agents via Slack
+
+- 2 Mac mini's draaien 24/7 om code te schrijven, Jeffrey zijn eigen laptop is eigenlijk het portaal
+
 ### Muzo Brain
 - Met een Block (Pim?) nemen ze gesprekken op en alles wordt naar een superdatabase gestuurd (Muzo Brain).
 - Al gebouwde features / data
