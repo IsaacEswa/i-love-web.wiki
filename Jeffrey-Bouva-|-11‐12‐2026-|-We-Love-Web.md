@@ -50,6 +50,8 @@ Data-migratie nodig als je een nieuwe website hebt gemaakt, voor SEO
 
 - 2 Mac mini's draaien 24/7 om code te schrijven, Jeffrey zijn eigen laptop is eigenlijk het portaal
 
+- Agents doen bijna alles, planning maken, artikelen lezen, mail overzicht etc. Er is een killswitch om alles uit te schakelen als AI iets raars probeert
+
 ### Muzo Brain
 - Met een Block (Pim?) nemen ze gesprekken op en alles wordt naar een superdatabase gestuurd (Muzo Brain).
 - Al gebouwde features / data
