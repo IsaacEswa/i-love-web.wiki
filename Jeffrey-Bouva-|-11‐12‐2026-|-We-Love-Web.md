@@ -56,3 +56,8 @@ Data-migratie nodig als je een nieuwe website hebt gemaakt, voor SEO
 - Met een Block (Pim?) nemen ze gesprekken op en alles wordt naar een superdatabase gestuurd (Muzo Brain).
 - Al gebouwde features / data
 
+### Tips
+- Vraag AI om uit te leggen ipv filmpjes kijken, stackoverflow etc. Het kan nu veel sneller
+- Superbase + Vercel / Directus + Netlify
+- trigger.dev
+- Sentry
